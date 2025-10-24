@@ -15,7 +15,7 @@ uvx --from xannounce-parser xparser 'Market Support for Clearpool(CPOOL) (KRW, B
 
 ## 安装
 
-使用 uv(推荐)
+使用 uv (推荐)
 
 ```bash
 uv add xannounce-parser
@@ -25,12 +25,6 @@ uv add xannounce-parser
 
 ```bash
 pip install xannounce-parser
-```
-
-## 不安装测试
-
-```bash
-uvx --from xannounce-parser xparser 'Market Support for Clearpool(CPOOL) (KRW, BTC, USDT Market)'
 ```
 
 ## 为何不用 X?
